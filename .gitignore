@@ -1,0 +1,6 @@
+node_modules/
+downloads/
+.pw-profile/
+credentials.txt
+__pycache__/
+*.pyc
